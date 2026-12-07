@@ -1,0 +1,11 @@
+{
+  "name": "bjj-performance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline-first strength & conditioning PWA. No build step; this file only enables Node to run the logic tests.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/",
+    "serve": "python -m http.server 8080"
+  }
+}
